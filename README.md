@@ -1,5 +1,9 @@
 # ИИкона · Руководство пользователя
 
+<a href="https://infostart.ru/1c/articles/2585691/">
+  <img src="https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg" alt="Инфостарт" width="140">
+</a>
+
 **[Установка и первый ответ](начало-работы/README.md)** · [Обновление](начало-работы/README.md#обновление) · [Скачать расширение](https://github.com/andromanpro/1c-ai-connector/releases/latest) · [Частые вопросы](faq/README.md)
 
 Если ИИкона уже настроена, откройте **«ИИкона → Работа с ИИ → Чат с экспертом»**. Выберите эксперта, напишите вопрос и нажмите «Отправить». Для отдельной беседы нажмите **+** в левой панели.
@@ -34,10 +38,6 @@
 [Изменения](изменения/1.9.8.md) · [Совместимость и проверки](совместимость/README.md) · [Предыдущие выпуски](https://github.com/andromanpro/1c-ai-connector/blob/main/docs/releases/README.md) · [Исходники](https://github.com/andromanpro/1c-ai-connector) · [Сообщить об ошибке](https://github.com/andromanpro/1c-ai-connector/issues)
 
 Часть иллюстраций снята в предыдущих версиях. Ориентируйтесь на названия команд в тексте. В примерах замените значения в угловых скобках своими адресами и путями.
-
-<a href="https://infostart.ru/1c/articles/2585691/">
-  <img src="https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg" alt="Инфостарт" width="140">
-</a>
 
 [ИИкона на Инфостарте — описание и файл](https://infostart.ru/1c/articles/2585691/).
 
