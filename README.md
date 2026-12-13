@@ -35,9 +35,9 @@
 
 Состав команд зависит от [прав пользователя](начало-работы/README.md#2-выдать-права). Если в разделе нет настроек моделей, обратитесь к администратору ИИконы.
 
-## Версия 1.9.8
+## Версия 1.9.9
 
-[Изменения](изменения/1.9.8.md) · [Совместимость и проверки](совместимость/README.md) · [Предыдущие выпуски](https://github.com/andromanpro/1c-ai-connector/blob/main/docs/releases/README.md) · [Исходники](https://github.com/andromanpro/1c-ai-connector) · [Сообщить об ошибке](https://github.com/andromanpro/1c-ai-connector/issues)
+[Изменения](изменения/1.9.9.md) · [Совместимость и проверки](совместимость/README.md) · [Предыдущие выпуски](https://github.com/andromanpro/1c-ai-connector/blob/main/docs/releases/README.md) · [Исходники](https://github.com/andromanpro/1c-ai-connector) · [Сообщить об ошибке](https://github.com/andromanpro/1c-ai-connector/issues)
 
 Часть иллюстраций снята в предыдущих версиях. Ориентируйтесь на названия команд в тексте. В примерах замените значения в угловых скобках своими адресами и путями.
 
